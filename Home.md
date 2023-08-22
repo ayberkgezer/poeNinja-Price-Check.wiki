@@ -9,12 +9,12 @@ Commands use autocomplete. It is enough to type the desired option and select it
 ## Commands
 | Commands            | 
 | :--------           | 
-| [/pricecurrency]()      | 
-| [/priceessence]()      |
-| [/pricefossil]()      |
-| [/pricefragment]()     |
-| [/priceoil]()     |
-| [/pricescarab]()     |
+| [/pricecurrency](https://github.com/ayberkgezer/poeNinja-Price-Check/wiki#pricecurrency) | 
+| [/priceessence](https://github.com/ayberkgezer/poeNinja-Price-Check/wiki#priceessence)   |
+| [/pricefossil](https://github.com/ayberkgezer/poeNinja-Price-Check/wiki#pricefossil)     |
+| [/pricefragment](https://github.com/ayberkgezer/poeNinja-Price-Check/wiki#pricefragment) |
+| [/priceoil](https://github.com/ayberkgezer/poeNinja-Price-Check/wiki#priceoil)           |
+| [/pricescarab](https://github.com/ayberkgezer/poeNinja-Price-Check/wiki#pricescarab)     |
 ***
 
 ### **/pricecurrency**
