@@ -7,7 +7,7 @@ Attention!! Prices are updated from the softcore version of the active league.!!
 Commands use autocomplete. It is enough to type the desired option and select it without completing it.
 ***
 ## Commands
-| Commands            | 
+| poeNinja Commands            | 
 | :--------           | 
 | [/pricecurrency](https://github.com/ayberkgezer/poeNinja-Price-Check/wiki#pricecurrency) | 
 | [/priceessence](https://github.com/ayberkgezer/poeNinja-Price-Check/wiki#priceessence)   |
